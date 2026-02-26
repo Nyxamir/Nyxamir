@@ -1,16 +1,46 @@
-## Hi there 👋
+# N Y X A M I R
 
-<!--
-**Nyxamir/Nyxamir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Building silent power in code.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🖤 About
+
+- 🐍 Python Developer  
+- 🐧 Linux Enthusiast  
+- ⚙️ Tool Builder  
+- 🌑 Operating in the shadows of logic  
+
+I create efficient systems, clean architectures, and purposeful tools.  
+Minimal surface. Maximum impact.
+
+---
+
+## ⚡ Tech Stack
+
+- Python
+- Linux
+- Git
+- Bash
+- FastAPI
+- PostgreSQL
+
+---
+
+## 🛠 Philosophy
+
+> Code should be silent, sharp, and effective.  
+> Tools should expose truth.  
+> Systems should serve people — not control them.
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nyxamir&show_icons=true&theme=dark)
+
+---
+
+## 🌌 Motto
+
+_"Move quietly. Build powerfully."_
